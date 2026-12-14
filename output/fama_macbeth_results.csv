@@ -1,0 +1,4 @@
+factor,column,n_months,avg_slope,nw_se,t_stat,p_value,nw_lag,avg_r2,share_positive,avg_stocks,avg_monthly_return_of_slope
+BM,book_to_market,21,-0.00396889,0.00969741,-0.409273,0.686689,2,0.0931226,0.52381,27.1429,-0.00396889
+EY,earnings_yield,21,-0.197786,0.0963385,-2.05303,0.0533838,2,0.103673,0.238095,27.1429,-0.197786
+FCF,fcf_yield,21,-0.0695876,0.0337037,-2.06469,0.0521633,2,0.0209048,0.380952,27.1429,-0.0695876

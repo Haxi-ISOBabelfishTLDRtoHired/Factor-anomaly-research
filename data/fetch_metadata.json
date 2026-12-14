@@ -1,0 +1,266 @@
+{
+  "fetched_at": "2026-12-06T13:57:36",
+  "start": "2020-01-01",
+  "end": "2024-12-31",
+  "publication_lag_days": {
+    "quarterly": 45,
+    "annual": 90
+  },
+  "tickers_requested": [
+    "AAPL",
+    "MSFT",
+    "GOOGL",
+    "AMZN",
+    "META",
+    "NVDA",
+    "NFLX",
+    "ORCL",
+    "CRM",
+    "ADBE",
+    "JPM",
+    "BAC",
+    "V",
+    "MA",
+    "GS",
+    "JNJ",
+    "UNH",
+    "PFE",
+    "MRK",
+    "ABT",
+    "PG",
+    "KO",
+    "PEP",
+    "WMT",
+    "HD",
+    "COST",
+    "MCD",
+    "DIS",
+    "XOM",
+    "CVX"
+  ],
+  "tickers_with_fundamentals": [
+    "AAPL",
+    "ABT",
+    "ADBE",
+    "AMZN",
+    "BAC",
+    "COST",
+    "CRM",
+    "CVX",
+    "DIS",
+    "GOOGL",
+    "GS",
+    "HD",
+    "JNJ",
+    "JPM",
+    "KO",
+    "MA",
+    "MCD",
+    "META",
+    "MRK",
+    "MSFT",
+    "NFLX",
+    "NVDA",
+    "ORCL",
+    "PEP",
+    "PFE",
+    "PG",
+    "UNH",
+    "V",
+    "WMT",
+    "XOM"
+  ],
+  "tickers_failed": [],
+  "price_rows": 1800,
+  "metric_rows": 1800,
+  "coverage_share": {
+    "AAPL": {
+      "book_to_market": 0.217,
+      "earnings_yield": 0.217,
+      "fcf_yield": 0.217
+    },
+    "ABT": {
+      "book_to_market": 0.367,
+      "earnings_yield": 0.367,
+      "fcf_yield": 0.367
+    },
+    "ADBE": {
+      "book_to_market": 0.383,
+      "earnings_yield": 0.383,
+      "fcf_yield": 0.383
+    },
+    "AMZN": {
+      "book_to_market": 0.367,
+      "earnings_yield": 0.367,
+      "fcf_yield": 0.367
+    },
+    "BAC": {
+      "book_to_market": 0.367,
+      "earnings_yield": 0.367,
+      "fcf_yield": 0.367
+    },
+    "COST": {
+      "book_to_market": 0.233,
+      "earnings_yield": 0.233,
+      "fcf_yield": 0.233
+    },
+    "CRM": {
+      "book_to_market": 0.333,
+      "earnings_yield": 0.333,
+      "fcf_yield": 0.333
+    },
+    "CVX": {
+      "book_to_market": 0.367,
+      "earnings_yield": 0.367,
+      "fcf_yield": 0.367
+    },
+    "DIS": {
+      "book_to_market": 0.217,
+      "earnings_yield": 0.217,
+      "fcf_yield": 0.217
+    },
+    "GOOGL": {
+      "book_to_market": 0.367,
+      "earnings_yield": 0.367,
+      "fcf_yield": 0.367
+    },
+    "GS": {
+      "book_to_market": 0.367,
+      "earnings_yield": 0.367,
+      "fcf_yield": 0.367
+    },
+    "HD": {
+      "book_to_market": 0.333,
+      "earnings_yield": 0.333,
+      "fcf_yield": 0.333
+    },
+    "JNJ": {
+      "book_to_market": 0.367,
+      "earnings_yield": 0.367,
+      "fcf_yield": 0.367
+    },
+    "JPM": {
+      "book_to_market": 0.367,
+      "earnings_yield": 0.367,
+      "fcf_yield": 0.367
+    },
+    "KO": {
+      "book_to_market": 0.367,
+      "earnings_yield": 0.367,
+      "fcf_yield": 0.367
+    },
+    "MA": {
+      "book_to_market": 0.367,
+      "earnings_yield": 0.367,
+      "fcf_yield": 0.367
+    },
+    "MCD": {
+      "book_to_market": 0.367,
+      "earnings_yield": 0.367,
+      "fcf_yield": 0.367
+    },
+    "META": {
+      "book_to_market": 0.367,
+      "earnings_yield": 0.367,
+      "fcf_yield": 0.367
+    },
+    "MRK": {
+      "book_to_market": 0.367,
+      "earnings_yield": 0.367,
+      "fcf_yield": 0.367
+    },
+    "MSFT": {
+      "book_to_market": 0.267,
+      "earnings_yield": 0.267,
+      "fcf_yield": 0.267
+    },
+    "NFLX": {
+      "book_to_market": 0.367,
+      "earnings_yield": 0.367,
+      "fcf_yield": 0.367
+    },
+    "NVDA": {
+      "book_to_market": 0.333,
+      "earnings_yield": 0.333,
+      "fcf_yield": 0.333
+    },
+    "ORCL": {
+      "book_to_market": 0.283,
+      "earnings_yield": 0.283,
+      "fcf_yield": 0.283
+    },
+    "PEP": {
+      "book_to_market": 0.367,
+      "earnings_yield": 0.367,
+      "fcf_yield": 0.367
+    },
+    "PFE": {
+      "book_to_market": 0.367,
+      "earnings_yield": 0.367,
+      "fcf_yield": 0.367
+    },
+    "PG": {
+      "book_to_market": 0.267,
+      "earnings_yield": 0.267,
+      "fcf_yield": 0.267
+    },
+    "UNH": {
+      "book_to_market": 0.367,
+      "earnings_yield": 0.367,
+      "fcf_yield": 0.367
+    },
+    "V": {
+      "book_to_market": 0.217,
+      "earnings_yield": 0.217,
+      "fcf_yield": 0.217
+    },
+    "WMT": {
+      "book_to_market": 0.333,
+      "earnings_yield": 0.333,
+      "fcf_yield": 0.333
+    },
+    "XOM": {
+      "book_to_market": 0.367,
+      "earnings_yield": 0.367,
+      "fcf_yield": 0.367
+    }
+  },
+  "first_month_with_value_metrics": {
+    "AAPL": "2023-12-31",
+    "ABT": "2023-03-31",
+    "ADBE": "2023-02-28",
+    "AMZN": "2023-03-31",
+    "BAC": "2023-03-31",
+    "COST": "2023-11-30",
+    "CRM": "2023-05-31",
+    "CVX": "2023-03-31",
+    "DIS": "2023-12-31",
+    "GOOGL": "2023-03-31",
+    "GS": "2023-03-31",
+    "HD": "2023-05-31",
+    "JNJ": "2023-03-31",
+    "JPM": "2023-03-31",
+    "KO": "2023-03-31",
+    "MA": "2023-03-31",
+    "MCD": "2023-03-31",
+    "META": "2023-03-31",
+    "MRK": "2023-03-31",
+    "MSFT": "2023-09-30",
+    "NFLX": "2023-03-31",
+    "NVDA": "2023-05-31",
+    "ORCL": "2023-08-31",
+    "PEP": "2023-03-31",
+    "PFE": "2023-03-31",
+    "PG": "2023-09-30",
+    "UNH": "2023-03-31",
+    "V": "2023-12-31",
+    "WMT": "2023-05-31",
+    "XOM": "2023-03-31"
+  },
+  "source": "yfinance / Yahoo Finance",
+  "caveats": [
+    "Yahoo caps statement history at ~4 annual / ~5 quarterly periods.",
+    "Earlier fiscal years fall back to annual statements and are forward-filled.",
+    "2020-2021 fundamentals are generally unavailable from this source."
+  ]
+}
